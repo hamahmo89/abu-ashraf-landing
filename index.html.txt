@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abu-Ashraf Collections | The Modern Gentleman</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #fcfcfc; color: #1a1a1a; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .gold-accent { color: #c5a059; }
+        .bg-navy { background-color: #0a1128; }
+        .btn-gold { background-color: #c5a059; color: white; transition: 0.3s; }
+        .btn-gold:hover { background-color: #a38445; }
+    </style>
+</head>
+<body>
+
+    <header class="relative h-screen flex items-center justify-center text-center bg-navy text-white px-4">
+        <div class="absolute inset-0 opacity-40">
+            <img src="https://images.unsplash.com/photo-1590664095641-7fa05f689813?auto=format&fit=crop&q=80&w=1920" alt="Luxury Background" class="w-full h-full object-cover">
+        </div>
+        <div class="relative z-10 max-w-3xl">
+            <h1 class="text-5xl md:text-7xl mb-6">Abu-Ashraf Collections</h1>
+            <p class="text-xl md:text-2xl mb-8 font-light italic">"Where Italian Craftsmanship Meets the Modern Gentleman."</p>
+            <a href="#join" class="btn-gold px-8 py-4 text-lg font-semibold rounded-sm uppercase tracking-widest">Secure Your Style Guide</a>
+        </div>
+    </header>
+
+    <section class="py-20 px-6 max-w-6xl mx-auto">
+        <h2 class="text-4xl text-center mb-16 underline decoration-1 underline-offset-8">The Abu-Ashraf Standard</h2>
+        <div class="grid md:grid-cols-3 gap-12 text-center">
+            <div>
+                <h3 class="text-2xl mb-4 gold-accent">Authentic Originals</h3>
+                <p class="text-gray-600">No replicas. Every wristwatch is a precision-engineered original, curated for accuracy and longevity.</p>
+            </div>
+            <div>
+                <h3 class="text-2xl mb-4 gold-accent">Italian Heritage</h3>
+                <p class="text-gray-600">Hand-finished leather shoes sourced from the finest artisans in Italy. Quality you can feel in every step.</p>
+            </div>
+            <div>
+                <h3 class="text-2xl mb-4 gold-accent">Curated Selection</h3>
+                <p class="text-gray-600">We don't just sell items; we provide pairings. Our collections ensure your shoes, watch, and polo are perfectly synchronized.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-gray-100 py-16">
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-gray-300 h-96 flex items-center justify-center rounded">
+                <img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?auto=format&fit=crop&q=80&w=800" alt="Classic Watch" class="h-full w-full object-cover rounded shadow-lg">
+            </div>
+            <div class="bg-gray-300 h-96 flex items-center justify-center rounded">
+                <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&q=80&w=800" alt="Italian Shoes" class="h-full w-full object-cover rounded shadow-lg">
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-6 bg-white">
+        <h2 class="text-4xl text-center mb-16">Voices of Connoisseurs</h2>
+        <div class="max-w-4xl mx-auto space-y-8">
+            <blockquote class="border-l-4 border-gold p-6 italic bg-gray-50">
+                "The Italian loafers I bought aren't just shoes; they are a confidence booster. People notice the quality before I even speak."
+                <cite class="block mt-4 font-semibold not-italic">— Dr. Alabi Samuel</cite>
+            </blockquote>
+            <blockquote class="border-l-4 border-gold p-6 italic bg-gray-50">
+                "Finally, a dealer in Nigeria who delivers actual original wristwatches. The weight and precision are unmistakable."
+                <cite class="block mt-4 font-semibold not-italic">— Capt. Ibrahim Mahmoud</cite>
+            </blockquote>
+            <blockquote class="border-l-4 border-gold p-6 italic bg-gray-50">
+                "The Gentleman’s Style Guide changed how I dress for meetings. Abu-Ashraf makes luxury feel personal."
+                <cite class="block mt-4 font-semibold not-italic">— Engr. Tunde Olaoti</cite>
+            </blockquote>
+            <blockquote class="border-l-4 border-gold p-6 italic bg-gray-50">
+                "Superior customer service and impeccable taste. The silver-link watch I purchased is now my daily statement piece."
+                <cite class="block mt-4 font-semibold not-italic">— Alhaji Ishaq Abdul</cite>
+            </blockquote>
+            <blockquote class="border-l-4 border-gold p-6 italic bg-gray-50">
+                "Best Italian shoe collection in Kwara. Authentic leather that actually lasts. Highly recommended."
+                <cite class="block mt-4 font-semibold not-italic">— Mr. Tajudeen Ademola</cite>
+            </blockquote>
+        </div>
+    </section>
+
+    <section id="join" class="py-20 bg-navy text-white text-center px-6">
+        <h2 class="text-4xl mb-6">Get The Impeccable Executive Look</h2>
+        <p class="mb-10 text-gray-300 max-w-xl mx-auto">Join our inner circle and receive our exclusive 5-minute style guide on pairing Italian shoes with original timepieces.</p>
+        
+        <div class="max-w-2xl mx-auto bg-white p-2 rounded shadow-2xl">
+            <iframe data-tally-src="https://tally.so/embed/YOUR_FORM_ID?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="300" frameborder="0" title="Join Abu-Ashraf Collections"></iframe>
+            <script>var d=window,e=document,f=function(){var a=e.getElementsByTagName("script")[0],b=e.createElement("script");b.src="https://tally.so/widgets/embed.js",b.onload=d.Tally.loadEmbeds,a.parentNode.insertBefore(b,a)};"undefined"!=typeof Tally?Tally.loadEmbeds():d.addEventListener("load",f);</script>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-gray-900 text-gray-400 text-center">
+        <div class="mb-6">
+            <p class="text-white font-semibold">ABU-ASHRAF COLLECTIONS</p>
+            <p>Ilorin, Kwara State, Nigeria</p>
+            <p>WhatsApp: +234 [Your Number]</p>
+            <p>Email: info@abuashraf.com</p>
+        </div>
+        <p class="text-sm">&copy; 2026 Abu-Ashraf Collections. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
